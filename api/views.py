@@ -8,10 +8,11 @@ import os
 def home(request):
     """Main endpoint with app info"""
     return Response({
-        'message': 'Hello from Django Backend!',
-        'version': os.environ.get('APP_VERSION', '1.0.0'),
+        'message': 'Hello from Django Backend - GitOps Demo!',
+        'version': os.environ.get('APP_VERSION', '1.0.1'),
         'environment': os.environ.get('ENVIRONMENT', 'development'),
         'timestamp': datetime.now().isoformat(),
+        'gitops_status': 'Updated via GitOps workflow!',
     })
 
 
